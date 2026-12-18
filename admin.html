@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Back-office — Académie E-commerce</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#f8fafc;--t:#0f172a;--m:#64748b;--a:#4f46e5;--a2:#7c3aed;--l:#e2e8f0;--ok:#16a34a;--ko:#dc2626}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:960px;margin:auto;padding:0 20px 60px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--l)}
+header .w{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;gap:10px;flex-wrap:wrap}
+.lg{display:flex;align-items:center;gap:10px;font-weight:700}.lg span{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-size:.8rem}
+.lg small{font-weight:600;color:var(--a);background:#eef2ff;border-radius:99px;padding:2px 10px;font-size:.75rem}
+button,.b{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 4px 14px rgba(79,70,229,.22)}
+button:disabled{opacity:.5;cursor:not-allowed}.g{background:#fff;color:var(--t);border:1px solid var(--l);box-shadow:none}.d{background:#fff;color:var(--ko);border:1px solid #fecaca;box-shadow:none;padding:6px 12px;font-size:.85rem}
+h1{font-size:1.7rem;letter-spacing:-.02em;margin:28px 0 4px}.sub{color:var(--m);margin:0 0 22px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.kp div{background:#fff;border:1px solid var(--l);border-radius:16px;padding:16px}.kp b{display:block;font-size:1.9rem;color:var(--a);letter-spacing:-.02em}.kp small{color:var(--m)}
+.c{background:#fff;border:1px solid var(--l);border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 1px 3px rgba(15,23,42,.04)}.c h2{margin:0 0 14px;font-size:1.15rem}
+label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 2px;color:var(--m)}
+input,select,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid var(--l);background:#fff;color:var(--t);font:inherit}input:focus,select:focus,textarea:focus{outline:2px solid var(--a);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:620px){.row{grid-template-columns:1fr}}
+.pg{height:10px;background:var(--l);border-radius:99px;overflow:hidden;margin-top:14px;display:none}.pg i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width .2s}
+.ln{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--l);flex-wrap:wrap}.ln .t{flex:1;min-width:180px}.ln small{color:var(--m);display:block}
+.st{font-size:.78rem;font-weight:600;border-radius:99px;padding:3px 10px}.on{background:#dcfce7;color:var(--ok)}.off{background:#fef3c7;color:#b45309}
+.fh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}.fh h3{margin:0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--t);color:#fff;padding:12px 20px;border-radius:12px;display:none;z-index:9;max-width:90vw}
+#gate{text-align:center;padding:90px 10px}#app{display:none}
+</style></head><body>
+<header><div class="w"><div class="lg"><span>▶</span>Académie E-commerce <small>Back-office</small></div><a class="b g" href="/">← Voir le site</a></div></header>
+<div class="w">
+<div id="gate"><h1>Vérification…</h1></div>
+<div id="app"><h1>Tableau de bord</h1><p class="sub">Gérez vos formations et vos vidéos.</p>
+<div class="kp"><div><b id="k1">0</b><small>Formations</small></div><div><b id="k2">0</b><small>Leçons</small></div><div><b id="k3">0</b><small>Vidéos en ligne</small></div></div>
+<div class="c"><h2>🎬 Ajouter une vidéo</h2>
+<label>Formation</label><select id="cs"></select>
+<div class="row"><div><label>Module</label><input id="mo" placeholder="ex. 3. Recherche de produits"></div><div><label>Ordre d’affichage</label><input id="po" type="number" placeholder="1, 2, 3…"></div></div>
+<label>Titre de la leçon</label><input id="lt" placeholder="ex. Les critères d’un produit gagnant">
+<label>Fichier vidéo</label><input id="vf" type="file" accept="video/*"><br><br>
+<button id="al">Téléverser la vidéo</button><div class="pg" id="pg"><i id="pb"></i></div><small id="pt" style="color:var(--m)"></small></div>
+<div class="c"><h2>➕ Nouvelle formation</h2><label>Titre</label><input id="t" placeholder="Titre de la formation"><label>Description</label><textarea id="d" rows="2"></textarea>
+<div class="row"><div><label>Prix</label><input id="pr" type="number" step="0.01" placeholder="15000"></div><div><label>Devise</label><select id="cu"><option value="xof">FCFA</option><option value="eur">EUR</option><option value="usd">USD</option></select></div></div><br><button id="ac">Créer la formation</button></div>
+<h2 style="margin:30px 0 0;font-size:1.15rem">📚 Vos formations</h2><div id="ls"></div></div>
+</div><div id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const j=(u,m,b)=>fetch(u,{method:m,headers:{'Content-Type':'application/json'},body:b&&JSON.stringify(b)}).then(r=>r.json());
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t.h);t.h=setTimeout(()=>t.style.display='none',3500)}
+async function init(){const me=(await j('/api/me')).user,g=$('#gate');
+ if(!me){g.innerHTML='<h1>Connexion requise</h1><p class="sub">Connectez-vous sur le site avec votre compte administrateur.</p><a class="b" href="/">Aller au site</a>';return}
+ if(me.role!=='admin'){g.innerHTML='<h1>Accès réservé</h1><p class="sub">Ce compte n’est pas administrateur.</p><a class="b g" href="/">Retour au site</a>';return}
+ g.style.display='none';$('#app').style.display='block';load()}
+async function load(){const cs=await(await fetch('/api/courses')).json();$('#cs').innerHTML=cs.map(c=>`<option value="${c.id}">${esc(c.title)}</option>`).join('');
+ let n=0,v=0,h='';for(const c of cs){const d=await(await fetch('/api/courses/'+c.id)).json();n+=d.lessons.length;v+=d.lessons.filter(l=>l.has).length;
+  h+=`<div class="c"><div class="fh"><h3>${esc(c.title)}</h3><button class="d" onclick="del('courses',${c.id})">Supprimer la formation</button></div>`+(d.lessons.length?d.lessons.map(l=>`<div class="ln"><div class="t"><small>${esc(l.module)}</small>${esc(l.title)}</div>${l.has?'<span class="st on">Vidéo en ligne</span>':`<span class="st off">En attente</span><label class="b g" style="margin:0;padding:6px 12px;font-size:.85rem">Ajouter<input type="file" accept="video/*" hidden onchange="att(${l.id},this)"></label>`}<button class="d" onclick="del('lessons',${l.id})">×</button></div>`).join(''):'<p class="sub">Aucune leçon.</p>')+'</div>'}
+ $('#ls').innerHTML=h||'<p class="sub">Aucune formation.</p>';$('#k1').textContent=cs.length;$('#k2').textContent=n;$('#k3').textContent=v}
+function send(url,fd,done){const x=new XMLHttpRequest();x.open('POST',url);$('#pg').style.display='block';$('#pb').style.width='0';
+ x.upload.onprogress=e=>{if(e.lengthComputable){const p=Math.round(e.loaded/e.total*100);$('#pb').style.width=p+'%';$('#pt').textContent='Téléversement… '+p+' %'}};
+ x.onload=()=>{$('#pg').style.display='none';$('#pt').textContent='';done(x.status<300)};x.onerror=()=>{$('#pg').style.display='none';done(false)};x.send(fd)}
+function att(id,i){if(!i.files[0])return;const fd=new FormData();fd.append('video',i.files[0]);toast('Téléversement en cours…');send('/api/admin/lessons/'+id+'/video',fd,ok=>{toast(ok?'Vidéo ajoutée ✔':'Échec du téléversement');load()})}
+async function del(k,id){if(confirm('Supprimer définitivement ?')){await j('/api/admin/'+k+'/'+id,'DELETE');toast('Supprimé');load()}}
+$('#ac').onclick=async()=>{if(!$('#t').value||!$('#pr').value)return toast('Titre et prix requis');await j('/api/admin/courses','POST',{title:$('#t').value,descr:$('#d').value,price:$('#pr').value,currency:$('#cu').value});$('#t').value=$('#d').value=$('#pr').value='';toast('Formation créée ✔');load()};
+$('#al').onclick=()=>{const f=$('#vf').files[0];if(!f)return toast('Choisissez une vidéo');if(!$('#lt').value)return toast('Ajoutez un titre de leçon');
+ const fd=new FormData();fd.append('courseId',$('#cs').value);fd.append('title',$('#lt').value);fd.append('module',$('#mo').value);fd.append('pos',$('#po').value);fd.append('video',f);
+ $('#al').disabled=true;send('/api/admin/lessons',fd,ok=>{$('#al').disabled=false;toast(ok?'Vidéo ajoutée ✔':'Échec (êtes-vous connecté en admin ?)');if(ok){$('#lt').value=$('#vf').value='';load()}})};
+init();
+</script></body></html>
