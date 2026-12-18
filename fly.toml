@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for academie-drop on 2026-11-20T05:53:41Z
+# fly.toml app configuration file generated for acad-mie-drop on 2026-12-18T19:24:59Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'academie-drop'
-primary_region = 'ams'
+app = 'acad-mie-drop'
+primary_region = 'iad'
 
 [build]
 [env]
