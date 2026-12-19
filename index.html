@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Académie Dropshipping & E-commerce</title>
+<style>
+:root{--bg:#fff;--s:#f8fafc;--t:#0f172a;--m:#64748b;--a:#4f46e5;--a2:#7c3aed;--l:#e2e8f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:10px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--l)}
+.lg{display:flex;align-items:center;gap:10px;font-size:1.05rem;letter-spacing:-.01em}.lg span{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-size:.8rem}
+nav a,nav button{margin-left:8px}
+button,.b{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border:0;border-radius:12px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 6px 18px rgba(79,70,229,.25);transition:transform .15s,box-shadow .15s}
+button:hover,.b:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(79,70,229,.32)}
+.g{background:#fff;color:var(--t);border:1px solid var(--l);box-shadow:none}.g:hover{box-shadow:0 4px 12px rgba(15,23,42,.08)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0 36px}
+.tag{display:inline-block;background:#eef2ff;color:var(--a);border-radius:99px;padding:5px 14px;font-size:.82rem;font-weight:600;margin-bottom:18px}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.5rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--m);font-size:1.1rem;max-width:52ch;margin:0 0 26px}
+.mock{background:#fff;border:1px solid var(--l);border-radius:22px;padding:14px;box-shadow:0 30px 60px -20px rgba(79,70,229,.25)}
+.scr{aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#312e81,var(--a2));display:grid;place-items:center}
+.scr i{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--a);display:grid;place-items:center;font-style:normal;font-size:1.4rem;padding-left:4px}
+.mock .r{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:.88rem;color:var(--m)}.mock .r b{width:26px;height:26px;border-radius:8px;background:#eef2ff;color:var(--a);display:grid;place-items:center;font-size:.7rem}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);letter-spacing:-.02em;margin:72px 0 8px;line-height:1.2}.sub{color:var(--m);margin:0 0 24px}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.trust div{display:flex;gap:12px;align-items:center;background:var(--s);border:1px solid var(--l);border-radius:14px;padding:14px 16px}
+.trust i{font-style:normal;font-size:1.5rem}.trust b{display:block;font-size:.95rem}.trust small{color:var(--m)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;background:linear-gradient(135deg,#eef2ff,#f5f3ff);border-radius:22px;padding:28px;margin:56px 0 0}
+.stats div{text-align:center}.stat{display:block;font-size:2.4rem;font-weight:800;letter-spacing:-.03em;color:var(--a)}.stats small{color:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.c{background:#fff;border:1px solid var(--l);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 3px rgba(15,23,42,.04);transition:transform .2s,box-shadow .2s}
+.c:hover{transform:translateY(-4px);box-shadow:0 18px 36px -12px rgba(15,23,42,.14)}.c h3{margin:0}.c p{color:var(--m);margin:0;flex:1}.c small{color:var(--m)}
+.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.ft div{background:var(--s);border:1px solid var(--l);border-radius:16px;padding:20px}.ft b{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#eef2ff;color:var(--a);margin-bottom:12px}
+.ft h3{margin:0 0 6px;font-size:1.05rem}.ft p{margin:0;color:var(--m);font-size:.92rem}
+details{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;margin:10px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--m);margin:10px 0 0}
+.cta{text-align:center;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border-radius:24px;padding:48px 20px;margin:72px 0 0}.cta h2{margin:0 0 18px;color:#fff}.cta .b{background:#fff;color:var(--a);box-shadow:none}
+dialog{background:#fff;color:var(--t);border:0;border-radius:20px;width:min(400px,92vw);padding:24px;box-shadow:0 30px 80px rgba(15,23,42,.3)}dialog::backdrop{background:rgba(15,23,42,.5)}
+input{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid var(--l);background:#fff;color:var(--t);font:inherit}input:focus{outline:2px solid var(--a);border-color:transparent}
+#pm button{display:block;width:100%;margin:8px 0}
+video{width:100%;border-radius:16px;background:#000;max-height:62vh}
+#view{margin-top:20px}#lessons h3{margin:22px 0 6px;font-size:1rem;color:var(--a)}#lessons button{display:block;width:100%;text-align:left;margin:6px 0}
+footer{color:var(--m);text-align:center;padding:56px 0 36px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+#hv video{display:block;border-radius:14px;max-height:none}#nav{display:flex;gap:6px;flex-shrink:0}nav a,nav button{margin-left:0}.lg{white-space:nowrap}
+@media(max-width:520px){nav{gap:6px}.lg{font-size:.9rem;gap:8px}.lg span{width:28px;height:28px}nav button,nav .b{padding:8px 11px;font-size:.82rem}}
+#hv{position:relative}.snd{position:absolute;top:26px;right:26px;background:rgba(15,23,42,.78);box-shadow:none;padding:8px 14px;font-size:.85rem;border-radius:99px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.chips span{background:#eef2ff;color:var(--a);border-radius:99px;padding:5px 14px;font-size:.85rem;font-weight:600}
+.pgm{display:grid;gap:12px}.mod{padding:0;margin:0;border-radius:18px;overflow:hidden;transition:box-shadow .2s,border-color .2s}.mod[open]{border-color:#c7d2fe;box-shadow:0 14px 32px -14px rgba(79,70,229,.3)}
+.mod summary{display:flex;align-items:center;gap:14px;padding:16px 18px;list-style:none;font-weight:400}.mod summary::-webkit-details-marker{display:none}
+.n{flex:none;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;display:grid;place-items:center;font-weight:800;box-shadow:0 6px 14px rgba(79,70,229,.3)}
+.mt{flex:1;display:flex;flex-direction:column;line-height:1.3}.mt strong{font-size:1.05rem}.mt small{color:var(--m)}
+.ch{flex:none;width:9px;height:9px;border-right:2px solid var(--m);border-bottom:2px solid var(--m);transform:rotate(45deg);transition:transform .2s;margin:0 6px 4px 0}.mod[open] .ch{transform:rotate(-135deg);margin-bottom:-4px}
+.mod ul{list-style:none;margin:0;padding:0 18px 12px 78px}.mod li{position:relative;padding:10px 0 10px 22px;color:var(--m);border-top:1px solid var(--l)}
+.mod li::before{content:"▶";position:absolute;left:0;top:11px;font-size:.6rem;line-height:1.9;color:var(--a)}
+@media(max-width:520px){.mod ul{padding-left:18px}}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:36px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:780px){.w{max-width:none;padding:0}
+.w>nav,.hero>div:first-child,.w h2,.w .sub,.w footer{padding-left:14px;padding-right:14px}
+.mock,.c,.ft div,.trust div,details,.cta,.stats{border-left:0;border-right:0;border-radius:0}
+#hv video,#vid{border-radius:0}.mock{padding-left:0;padding-right:0}.stats{margin-left:0;margin-right:0}}
+.ord{background:var(--s);border:1px solid var(--l);border-radius:14px;padding:14px 16px;margin-bottom:16px}.ord div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.ord b{text-align:right}.ord .tot{border-top:1px dashed var(--l);margin-top:10px;padding-top:10px}.ord .tot b{font-size:1.3rem;color:var(--a)}
+#pm{margin:6px 0 14px}#pm button{margin:6px 0}#pm button.sel{border:2px solid var(--a);background:#eef2ff;color:var(--a)}#go{width:100%}
+#pbn{display:none;position:sticky;top:62px;z-index:4;margin:10px 0;padding:12px 16px;border-radius:12px;background:#eef2ff;color:var(--a);font-weight:600;text-align:center}#pbn.ok{background:#dcfce7;color:#15803d}#pbn.ko{background:#fee2e2;color:#b91c1c}
+</style></head><body><div class="w">
+<nav><b class="lg"><span>▶</span>Académie E-commerce</b><div id="nav"></div></nav><div id="pbn"></div>
+<section class="hero"><div><span class="tag">Formation 100 % vidéo</span><h1>Lancez votre boutique en ligne et <em>vendez avec le dropshipping</em></h1>
+<p>De la création de la boutique à la publicité, apprenez chaque étape avec des vidéos claires. Paiement sécurisé, accès immédiat après achat.</p>
+<a class="b" href="#formations">Voir la formation</a> <a class="b g" href="#programme">Le programme</a></div>
+<div class="mock" id="hv" aria-hidden="true"><div class="scr"><i>▶</i></div><div class="r"><b>1</b>Qu’est-ce que le dropshipping ?</div><div class="r"><b>2</b>Choisir sa plateforme</div><div class="r"><b>3</b>Les critères d’un produit gagnant</div></div></section>
+<section id="portfolio"><span class="tag" style="margin-top:56px">Programme complet</span><h2 id="programme" style="margin-top:0">Tout ce que vous allez maîtriser</h2><p class="sub">Une progression claire, de l’idée à une boutique qui vend.</p><div class="chips"><span>7 modules</span><span>24 leçons vidéo</span><span>Accès dès le paiement</span></div><div class="pgm"><details class="mod" open><summary><b class="n">01</b><span class="mt"><strong>Les bases du dropshipping</strong><small>3 leçons</small></span><i class="ch"></i></summary><ul><li>Qu’est-ce que le dropshipping ?</li><li>Modèle économique, marges et budget de départ</li><li>Les outils indispensables</li></ul></details><details class="mod"><summary><b class="n">02</b><span class="mt"><strong>Création de la boutique</strong><small>4 leçons</small></span><i class="ch"></i></summary><ul><li>Choisir sa plateforme (Shopify, WooCommerce…)</li><li>Design, pages essentielles et fiche produit</li><li>Moyens de paiement et livraison</li><li>Mentions légales et confiance client</li></ul></details><details class="mod"><summary><b class="n">03</b><span class="mt"><strong>Recherche de produits</strong><small>3 leçons</small></span><i class="ch"></i></summary><ul><li>Les critères d’un produit gagnant</li><li>Outils et méthodes de recherche</li><li>Analyser la concurrence</li></ul></details><details class="mod"><summary><b class="n">04</b><span class="mt"><strong>Fournisseurs</strong><small>3 leçons</small></span><i class="ch"></i></summary><ul><li>Trouver et comparer des fournisseurs</li><li>Commander des échantillons et tester</li><li>Délais, retours et service client</li></ul></details><details class="mod"><summary><b class="n">05</b><span class="mt"><strong>Marchés à cibler</strong><small>3 leçons</small></span><i class="ch"></i></summary><ul><li>Choisir son pays et sa niche</li><li>Analyser son audience et ses clients idéaux</li><li>Spécificités locales : paiement à la livraison, logistique</li></ul></details><details class="mod"><summary><b class="n">06</b><span class="mt"><strong>Publicité</strong><small>5 leçons</small></span><i class="ch"></i></summary><ul><li>Les bases de la publicité Facebook &amp; Instagram</li><li>Publicité TikTok</li><li>Créer des visuels et vidéos qui vendent</li><li>Tester, mesurer et optimiser (ROAS)</li><li>Passer à l’échelle</li></ul></details><details class="mod"><summary><b class="n">07</b><span class="mt"><strong>Gestion et croissance</strong><small>3 leçons</small></span><i class="ch"></i></summary><ul><li>Service client et suivi des commandes</li><li>Analyser ses chiffres</li><li>Automatiser et déléguer</li></ul></details></div>
+<h2>Questions fréquentes</h2>
+<details><summary>Comment payer ?</summary><p>Touchez « Acheter », vérifiez votre commande, puis payez sur la page sécurisée. Votre accès s’ouvre dès que le paiement est confirmé.</p></details>
+<details><summary>Quand ai-je accès à la formation ?</summary><p>Dès la confirmation du paiement, les vidéos s’ouvrent automatiquement dans votre compte.</p></details>
+<details><summary>Sur quels appareils puis-je suivre les vidéos ?</summary><p>Sur téléphone, tablette ou ordinateur, depuis votre compte personnel.</p></details>
+<details><summary>Une question avant d’acheter ?</summary><p>Écrivez-nous : [votre numéro WhatsApp ou email].</p></details>
+<div class="cta"><h2>Prêt à lancer votre boutique ?</h2><a class="b" href="#formations">Commencer la formation</a></div></section>
+<h2 id="formations">Formation</h2><p class="sub">Achetez une fois, accédez à toutes les vidéos.</p><div id="courses" class="grid"></div>
+<section id="view" style="display:none"><h2 id="vt"></h2><video id="vid" controls controlsList="nodownload" playsinline></video><div id="lessons"></div></section>
+<footer>© <span id="y"></span> — Tous droits réservés</footer></div>
+<dialog id="pay"><h3 style="margin:0 0 2px">Finaliser votre commande</h3><p style="margin:0 0 14px;color:var(--m);font-size:.9rem">🔒 Paiement sécurisé par Jèko</p>
+<div class="ord"><div><small>Formation</small><b id="ot"></b></div><div class="tot"><small>Total à payer</small><b id="op"></b></div></div>
+<small style="color:var(--m);font-weight:600">Moyen de paiement</small><div id="pm"><button class="g" data-m="wave">Wave</button><button class="g" data-m="orange">Orange Money</button><button class="g" data-m="mtn">MTN Mobile Money</button><button class="g" data-m="moov">Moov Money</button><button class="g" data-m="djamo">Djamo</button></div>
+<button id="go" disabled>Payer maintenant</button><p style="margin:10px 0 0;text-align:center;color:var(--m);font-size:.82rem">⚡ Accès immédiat aux vidéos après paiement</p>
+<button class="g" id="cx" style="width:100%;margin-top:8px">Annuler</button></dialog>
+<dialog id="dlg"><form method="dialog" id="f"><h3 id="dt">Connexion</h3><input id="n" placeholder="Nom" style="display:none"><input id="e" type="email" placeholder="Email" required><input id="p" type="password" placeholder="Mot de passe (8 car. min.)" required>
+<div id="er" style="color:#f2b8b5"></div><button>Valider</button> <button type="button" class="g" id="sw">Créer un compte</button></form></dialog>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api=(u,b)=>fetch(u,{method:b?'POST':'GET',headers:{'Content-Type':'application/json'},body:b&&JSON.stringify(b)}).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||'Erreur');return j});
+const fmt=c=>c.currency==='xof'?c.price.toLocaleString('fr-FR')+' FCFA':(c.price/100).toFixed(2)+' '+c.currency.toUpperCase();
+let me=null,reg=false,pend=0;$('#y').textContent=new Date().getFullYear();
+async function load(){me=(await api('/api/me')).user;
+ $('#nav').innerHTML=me?`${me.role==='admin'?'<a class="b g" href="/admin.html">Admin</a>':''}<button class="g" id="lo">Déconnexion</button>`:'<button id="li">Connexion</button>';
+ $('#lo')&&($('#lo').onclick=async()=>{await api('/api/logout',{});load()});$('#li')&&($('#li').onclick=()=>$('#dlg').showModal());
+ const cs=await api('/api/courses');$('#courses').innerHTML=cs.length?cs.map(c=>`<div class="c"><h3>${esc(c.title)}</h3><p>${esc(c.descr)}</p><small>${c.lessons} vidéo(s)</small>
+ ${c.owned?`<button data-o="${c.id}">▶ Accéder</button>`:`<button data-b="${c.id}">Acheter — ${fmt(c)}</button>`}</div>`).join(''):'<p>Bientôt disponible.</p>'}
+$('#courses').onclick=async e=>{const o=e.target.dataset.o,b=e.target.dataset.b;
+ if(b){if(!me)return $('#dlg').showModal();pend=+b;const cd=e.target.closest('.c');$('#ot').textContent=cd.querySelector('h3').textContent;$('#op').textContent=e.target.textContent.replace(/^Acheter\s*—\s*/,'');meth='';document.querySelectorAll('#pm button').forEach(x=>x.classList.remove('sel'));$('#go').disabled=true;$('#go').textContent='Payer maintenant';$('#pay').showModal()}
+ if(o){const d=await api('/api/courses/'+o);$('#vt').textContent=d.course.title;let g='',cu='';d.lessons.forEach(l=>{if(l.module!==cu){cu=l.module;g+=`<h3>${esc(cu)}</h3>`}g+=l.has?`<button class="g" data-l="${l.id}">▶ ${esc(l.title)}</button>`:`<button class="g" disabled style="opacity:.5">⏳ ${esc(l.title)} — bientôt</button>`});$('#lessons').innerHTML=g;$('#view').style.display='block';$('#view').scrollIntoView()}};
+$('#lessons').onclick=e=>{if(e.target.dataset.l){$('#vid').src='/video/'+e.target.dataset.l;$('#vid').play()}};
+let meth='';
+$('#pm').onclick=e=>{const m=e.target.dataset.m;if(!m)return;meth=m;document.querySelectorAll('#pm button').forEach(x=>x.classList.toggle('sel',x===e.target));$('#go').disabled=false};
+$('#go').onclick=async()=>{if(!meth)return;$('#go').disabled=true;$('#go').textContent='Redirection vers le paiement…';try{location=(await api('/api/checkout',{courseId:pend,method:meth})).url}catch(x){alert(x.message);$('#go').disabled=false;$('#go').textContent='Payer maintenant'}};
+$('#cx').onclick=()=>$('#pay').close();
+$('#sw').onclick=()=>{reg=!reg;$('#n').style.display=reg?'block':'none';$('#dt').textContent=reg?'Créer un compte':'Connexion';$('#sw').textContent=reg?'J’ai déjà un compte':'Créer un compte'};
+$('#f').onsubmit=async e=>{e.preventDefault();try{await api(reg?'/api/register':'/api/login',{email:$('#e').value,name:$('#n').value,password:$('#p').value});$('#dlg').close();load()}catch(x){$('#er').textContent=x.message}};
+function bn(t,c){const b=$('#pbn');b.className=c||'';b.textContent=t;b.style.display='block'}
+async function wait(){bn('Paiement reçu — activation de votre accès…');history.replaceState(null,'',location.pathname);
+ for(let i=0;i<40;i++){try{const cs=await api('/api/courses');if(cs.some(c=>c.owned)){bn('Accès activé ✔ Bonne formation !','ok');await load();const o=document.querySelector('[data-o]');if(o)o.click();return}}catch(x){}await new Promise(r=>setTimeout(r,3000))}
+ bn('Votre paiement est en cours de confirmation. Actualisez cette page dans quelques minutes.')}
+load();if(location.search.includes('paid=1'))wait();else if(location.search.includes('paid=0'))bn('Le paiement n’a pas abouti. Vous pouvez réessayer.','ko');
+</script><script>
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fm(n){return Math.round(n).toLocaleString('fr-FR')}
+function count(el){var to=+el.dataset.to,suf=el.dataset.suf||'';if(rm)return;var t0=performance.now();(function f(t){var p=Math.min((t-t0)/1800,1),e=1-Math.pow(1-p,3);el.textContent=fm(to*e)+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);if(e.target.classList.contains('stats'))e.target.querySelectorAll('[data-to]').forEach(count);e.target.classList.add('in')})},{threshold:.2});
+document.querySelectorAll('.stats,.ft div,.q,.cta,.trust div,details,#portfolio h2').forEach(function(el){if(!rm)el.classList.add('rv');io.observe(el)});
+})();
+</script><script>fetch('/api/promo').then(r=>r.json()).then(d=>{if(!d.has)return;var b=document.querySelector('#hv');b.removeAttribute('aria-hidden');
+b.innerHTML='<video autoplay muted loop playsinline controls preload="auto" src="/promo-video"></video><button id="snd" class="snd">🔊 Activer le son</button>';
+var v=b.querySelector('video'),s=b.querySelector('#snd');v.play().catch(function(){});
+s.onclick=function(){v.muted=false;v.currentTime=0;v.play();s.remove()};v.onvolumechange=function(){if(!v.muted&&s.isConnected)s.remove()}}).catch(function(){})</script></body></html>
